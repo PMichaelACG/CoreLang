@@ -23,6 +23,7 @@ BADNUM ({DIGIT}[A-Za-z0-9_.]*|"."{DIGIT}[A-Za-z0-9_.]*)
 "else"      { return KW_ELSE; }
 "while"     { return KW_WHILE; }
 "for"       { return KW_FOR; }
+"return"    { return KW_RETURN; }
 {IDENT}     { return leaf("Identifier", IDENTIFIER); }
 {HEX}       { return leaf("Integer", INT_LITERAL); }
 {DIGIT}+    { return leaf("Integer", INT_LITERAL); }
@@ -41,6 +42,7 @@ BADNUM ({DIGIT}[A-Za-z0-9_.]*|"."{DIGIT}[A-Za-z0-9_.]*)
 "/"         { return SLASH; }
 "%"         { return PERCENT; }
 ";"         { return SEMICOLON; }
+","         { return COMMA; }
 "("         { return LPAREN; }
 ")"         { return RPAREN; }
 "{"         { return LBRACE; }
