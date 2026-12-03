@@ -25,7 +25,7 @@ static AstNode *two(const char *kind, const char *text,
 %}
 %union { AstNode *node; const char *op; SemanticScope *scope; }
 %token <node> IDENTIFIER INT_LITERAL
-%token KW_LET KW_INT KW_PRINT
+%token KW_LET KW_INT KW_PRINT KW_RETURN COMMA
 %token ASSIGN PLUS MINUS SEMICOLON LPAREN RPAREN LEX_ERROR
 %start program
 /* The Ast allocation list owns every node, including discarded token values.
